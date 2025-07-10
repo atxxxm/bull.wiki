@@ -72,4 +72,24 @@ Restores the working directory to the state of the last commit in the current br
 
 **Usage**: `bull reset`
 
+### `show -last`
+Outputs the contents of all files of the last commit
+
+****Usage**: `bull show -last`
+
+### `show <hash_commit>`
+Outputs the contents of all files of the specified commit
+
+****Usage**: `bull show <hash_commit>`
+
+### `list -last`
+Displays the list of files in the last commit
+
+**Usage**: `bull list -last`
+
+### `list <hash_commit>`
+Displays a list of files in the specified commit
+
+**Usage**: `bull list <hash_commit>`
+
 
