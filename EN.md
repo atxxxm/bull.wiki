@@ -1,16 +1,26 @@
-Bull - simple version control system.
+Bull is a simple version control system.
 
-## Commands
+## Teams
 
 ### `init`
 Initializes a new Bull repository in the current directory. Creates the `.bull` directory, configures the base branch, and initializes the configuration files.
 
 **Usage**: `bull init`
 
-### `add`
+### `add <.>`
 Adds all non-ignored files in the current directory to the index for the next commit. Files specified in `.bullgnore' are excluded.
 
-**Usage**: `bull add`
+**Usage**: `bull add .`
+
+### `add <file, ...>`
+Adds all the specified files, the files that you specified are not ignored.
+
+**Usage**: `bull add <file1, ...>`
+
+### `add -clean`
+Clears the list of added files.
+
+**Usage**: `bull -clean>`
 
 ### `gnore`
 Creates an empty `.bullgnore` file in the current directory to specify files or templates that Bull should ignore.
@@ -63,7 +73,7 @@ Deletes the specified branch.
 **Usage**: `bull remove -b <branch name>`
 
 ### `remove -c <hash_commit>`
-Deletes the commit with the specified hash from the current branch.
+Deletes a commit with the specified hash from the current branch.
 
 **Usage**: `bull remove -c <hash_commit>`
 
@@ -75,15 +85,15 @@ Restores the working directory to the state of the last commit in the current br
 ### `show -last`
 Outputs the contents of all files of the last commit
 
-****Usage**: `bull show -last`
+**Usage**: `bull show -last`
 
 ### `show <hash_commit>`
 Outputs the contents of all files of the specified commit
 
-****Usage**: `bull show <hash_commit>`
+**Usage**: `bull show <hash_commit>`
 
 ### `list -last`
-Displays the list of files in the last commit
+Displays a list of files in the last commit.
 
 **Usage**: `bull list -last`
 
@@ -91,5 +101,3 @@ Displays the list of files in the last commit
 Displays a list of files in the specified commit
 
 **Usage**: `bull list <hash_commit>`
-
-
